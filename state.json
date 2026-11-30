@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 680,
+  "tick": 681,
   "day": 29,
-  "time": "2026-11-23T00:00:00Z",
+  "time": "2026-11-23T01:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 29.0
+    "food": 23.0
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 1.4,
+      "stock": 1.8,
       "pos": [
         4,
         11
@@ -128,7 +128,7 @@
       "id": "food-2",
       "type": "bush",
       "resource": "food",
-      "stock": 11.4,
+      "stock": 11.8,
       "pos": [
         -8,
         9
@@ -221,8 +221,8 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 60,
-        "energy": 25,
+        "hunger": 65,
+        "energy": 21,
         "company": 100
       },
       "task": "fire",
@@ -320,9 +320,9 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 55,
-        "energy": 25,
-        "company": 73.0
+        "hunger": 60,
+        "energy": 21,
+        "company": 100
       },
       "task": "fire",
       "carry": {
@@ -418,9 +418,9 @@
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 20,
-        "energy": 28.0,
-        "company": 37.5
+        "hunger": 25,
+        "energy": 40.0,
+        "company": 46.5
       },
       "task": "sleep",
       "carry": {},
@@ -500,7 +500,7 @@
       "tired_day": 13
     }
   ],
-  "pot": 7,
+  "pot": 6,
   "today": {
     "delivered": 11,
     "at_fire": [
@@ -513,14 +513,14 @@
         "food": 11
       },
       "stores_out": {
-        "food": 4.0
+        "food": 10.0
       },
       "project": {},
       "pot_in": 0,
-      "pot_out": 0
+      "pot_out": 1
     }
   },
-  "fires": 28,
+  "fires": 29,
   "ledgers": [
     {
       "stores_in": {
