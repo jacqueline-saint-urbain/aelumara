@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 692,
+  "tick": 693,
   "day": 29,
-  "time": "2026-11-23T12:00:00Z",
+  "time": "2026-11-23T13:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 22.0
+    "food": 21.0
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 6.2,
+      "stock": 6.6,
       "pos": [
         4,
         11
@@ -128,7 +128,7 @@
       "id": "food-2",
       "type": "bush",
       "resource": "food",
-      "stock": 10,
+      "stock": 10.4,
       "pos": [
         -8,
         9
@@ -214,18 +214,18 @@
       "color": "#ef6f6c",
       "home": "hut-1",
       "pos": [
-        6,
-        4
+        4.35,
+        9.77
       ],
       "talent": "wood",
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 10,
-        "energy": 73,
-        "company": 89
+        "hunger": 15,
+        "energy": 69,
+        "company": 88
       },
-      "task": "eat",
+      "task": "gather_food",
       "carry": {},
       "say": "A meal from the stores.",
       "delivered": 102,
@@ -317,15 +317,15 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 100,
-        "energy": 73,
-        "company": 78
+        "hunger": 50,
+        "energy": 69,
+        "company": 76
       },
-      "task": "stone",
+      "task": "eat",
       "carry": {
         "food": 1
       },
-      "say": "A shell on the stone.",
+      "say": "A meal from the stores.",
       "delivered": 98,
       "shells": 2,
       "stone_day": 29,
@@ -406,19 +406,19 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        -8,
-        9
+        0.48,
+        5.97
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 30,
-        "energy": 82.0,
-        "company": 35.5
+        "hunger": 35,
+        "energy": 76.0,
+        "company": 34.5
       },
-      "task": "gather_food",
+      "task": "deliver",
       "carry": {
         "food": 2
       },
@@ -511,7 +511,7 @@
         "food": 13
       },
       "stores_out": {
-        "food": 13.0
+        "food": 14.0
       },
       "project": {},
       "pot_in": 1,
