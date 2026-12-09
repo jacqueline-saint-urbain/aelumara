@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 701,
+  "tick": 702,
   "day": 30,
-  "time": "2026-11-23T21:00:00Z",
+  "time": "2026-11-23T22:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 30.0
+    "food": 29.0
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 0.8,
+      "stock": 0.2,
       "pos": [
         4,
         11
@@ -138,7 +138,7 @@
       "id": "food-3",
       "type": "bush",
       "resource": "food",
-      "stock": 9.8,
+      "stock": 10.2,
       "pos": [
         13,
         12
@@ -221,13 +221,13 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 55,
-        "energy": 37,
-        "company": 82.0
+        "hunger": 10,
+        "energy": 33,
+        "company": 81.0
       },
-      "task": "gather_food",
+      "task": "eat",
       "carry": {},
-      "say": "Berries for everyone.",
+      "say": "A meal from the stores.",
       "delivered": 106,
       "shells": 10,
       "temperament": 0.643,
@@ -308,8 +308,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        6,
-        4
+        0.86,
+        0.91
       ],
       "talent": "food",
       "likes": "food",
@@ -317,13 +317,13 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 40,
-        "energy": 37,
-        "company": 62.0
+        "hunger": 45,
+        "energy": 33,
+        "company": 61.0
       },
-      "task": "deliver",
+      "task": "fire",
       "carry": {},
-      "say": "Berries for everyone.",
+      "say": "The tide always brings something back. You have to be there when it goes out.",
       "delivered": 102,
       "shells": 2,
       "stone_day": 29,
@@ -404,20 +404,22 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        6,
-        4
+        4,
+        11
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 25,
-        "energy": 28.0,
-        "company": 28.5
+        "hunger": 30,
+        "energy": 22.0,
+        "company": 28.0
       },
-      "task": "deliver",
-      "carry": {},
+      "task": "gather_food",
+      "carry": {
+        "food": 1
+      },
       "say": "Berries for everyone.",
       "delivered": 166,
       "shells": 14,
@@ -503,7 +505,7 @@
         "food": 13
       },
       "stores_out": {
-        "food": 5.0
+        "food": 6.0
       },
       "project": {},
       "pot_in": 0,
