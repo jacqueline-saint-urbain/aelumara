@@ -353,6 +353,14 @@
       "by": "sim",
       "kind": "summary",
       "text": "The evening fire gathers Bram, Sélie, Nilo. Today: 11 resources delivered, raft at 100%. Shells in the pot: 6. A shared meal was cooked from the stores. Ledger: stores in 11 food, out 10 food; to the project nothing; pot +0 -1; shells: Bram 10, Sélie 2, Nilo 14."
+    },
+    {
+      "tick": 705,
+      "day": 30,
+      "at": "2026-11-24T01:00:00Z",
+      "by": "sim",
+      "kind": "summary",
+      "text": "The evening fire gathers Sélie, Nilo. Today: 13 resources delivered, raft at 100%. Shells in the pot: 6. A shared meal was cooked from the stores. Left early: Bram. Ledger: stores in 13 food, out 12 food; to the project nothing; pot +0 -1; shells: Bram 10, Sélie 2, Nilo 14."
     }
   ]
 }
