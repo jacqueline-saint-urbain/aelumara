@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 703,
+  "tick": 704,
   "day": 30,
-  "time": "2026-11-23T23:00:00Z",
+  "time": "2026-11-24T00:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 0.6,
+      "stock": 1.0,
       "pos": [
         4,
         11
@@ -138,7 +138,7 @@
       "id": "food-3",
       "type": "bush",
       "resource": "food",
-      "stock": 10.6,
+      "stock": 11.0,
       "pos": [
         13,
         12
@@ -221,13 +221,13 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 15,
-        "energy": 29,
-        "company": 80.0
+        "hunger": 20,
+        "energy": 25,
+        "company": 79.0
       },
-      "task": "fire",
+      "task": "sleep",
       "carry": {},
-      "say": "A meal from the stores.",
+      "say": "Good night, all. I need my bed.",
       "delivered": 106,
       "shells": 10,
       "temperament": 0.643,
@@ -317,9 +317,9 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 50,
-        "energy": 29,
-        "company": 84.0
+        "hunger": 55,
+        "energy": 25,
+        "company": 100
       },
       "task": "fire",
       "carry": {},
@@ -405,23 +405,23 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        0.12,
-        2.88
+        -1.5,
+        -0.5
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 35,
-        "energy": 16.0,
-        "company": 27.0
+        "hunger": 40,
+        "energy": 28.0,
+        "company": 26.0
       },
-      "task": "fire",
+      "task": "sleep",
       "carry": {
         "food": 1
       },
-      "say": "Berries for everyone.",
+      "say": "Good night.",
       "delivered": 166,
       "shells": 14,
       "temperament": 0.503,
@@ -502,7 +502,8 @@
   "today": {
     "delivered": 13,
     "at_fire": [
-      "npc-2"
+      "npc-2",
+      "npc-3"
     ],
     "ledger": {
       "stores_in": {
@@ -514,7 +515,10 @@
       "project": {},
       "pot_in": 0,
       "pot_out": 0
-    }
+    },
+    "left_fire": [
+      "npc-1"
+    ]
   },
   "fires": 29,
   "ledgers": [
