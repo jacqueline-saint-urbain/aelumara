@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 705,
+  "tick": 706,
   "day": 30,
-  "time": "2026-11-24T01:00:00Z",
+  "time": "2026-11-24T02:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 1.4,
+      "stock": 1.8,
       "pos": [
         4,
         11
@@ -138,7 +138,7 @@
       "id": "food-3",
       "type": "bush",
       "resource": "food",
-      "stock": 11.4,
+      "stock": 11.8,
       "pos": [
         13,
         12
@@ -221,9 +221,9 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 25,
-        "energy": 37,
-        "company": 78.0
+        "hunger": 30,
+        "energy": 49,
+        "company": 77.0
       },
       "task": "sleep",
       "carry": {},
@@ -308,8 +308,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        -1.5,
-        -0.5
+        4.31,
+        1.01
       ],
       "talent": "food",
       "likes": "food",
@@ -317,11 +317,11 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 60,
+        "hunger": 65,
         "energy": 21,
-        "company": 100
+        "company": 98
       },
-      "task": "fire",
+      "task": "go_home",
       "carry": {},
       "say": "The tide always brings something back. You have to be there when it goes out.",
       "delivered": 102,
@@ -413,9 +413,9 @@
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 45,
-        "energy": 40.0,
-        "company": 35.0
+        "hunger": 50,
+        "energy": 52.0,
+        "company": 34.0
       },
       "task": "sleep",
       "carry": {
