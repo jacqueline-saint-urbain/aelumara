@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 714,
+  "tick": 715,
   "day": 30,
-  "time": "2026-11-24T10:00:00Z",
+  "time": "2026-11-24T11:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 21.0
+    "food": 22.0
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 5.0,
+      "stock": 5.4,
       "pos": [
         4,
         11
@@ -138,7 +138,7 @@
       "id": "food-3",
       "type": "bush",
       "resource": "food",
-      "stock": 12,
+      "stock": 10,
       "pos": [
         13,
         12
@@ -214,20 +214,22 @@
       "color": "#ef6f6c",
       "home": "hut-1",
       "pos": [
-        9,
-        8
+        13,
+        12
       ],
       "talent": "wood",
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 20,
-        "energy": 96,
-        "company": 69.0
+        "hunger": 25,
+        "energy": 92,
+        "company": 68.0
       },
-      "task": "eat",
-      "carry": {},
-      "say": "A meal from the stores.",
+      "task": "gather_food",
+      "carry": {
+        "food": 2
+      },
+      "say": "Berries for everyone.",
       "delivered": 106,
       "shells": 10,
       "temperament": 0.643,
@@ -308,8 +310,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        6.28,
-        1.18
+        0.56,
+        -0.63
       ],
       "talent": "food",
       "likes": "food",
@@ -318,12 +320,12 @@
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
         "hunger": 100,
-        "energy": 81,
-        "company": 82
+        "energy": 77,
+        "company": 80
       },
       "task": "stone",
       "carry": {},
-      "say": "Good night.",
+      "say": "The tide always brings something back. You have to be there when it goes out.",
       "delivered": 102,
       "shells": 2,
       "stone_day": 29,
@@ -404,24 +406,22 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        -1.5,
-        -0.5
+        6,
+        4
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 40,
-        "energy": 79.0,
-        "company": 26.0
+        "hunger": 45,
+        "energy": 73.0,
+        "company": 25.0
       },
-      "task": "eat",
-      "carry": {
-        "food": 1
-      },
+      "task": "deliver",
+      "carry": {},
       "say": "A meal from the stores.",
-      "delivered": 166,
+      "delivered": 167,
       "shells": 14,
       "temperament": 0.503,
       "disposition": 0.5679,
@@ -498,14 +498,14 @@
   ],
   "pot": 6,
   "today": {
-    "delivered": 13,
+    "delivered": 14,
     "at_fire": [
       "npc-2",
       "npc-3"
     ],
     "ledger": {
       "stores_in": {
-        "food": 13
+        "food": 14
       },
       "stores_out": {
         "food": 14.0
