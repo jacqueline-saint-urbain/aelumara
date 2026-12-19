@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 728,
+  "tick": 729,
   "day": 31,
-  "time": "2026-11-25T00:00:00Z",
+  "time": "2026-11-25T01:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 28.7
+    "food": 22.7
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 1.6,
+      "stock": 2.0,
       "pos": [
         4,
         11
@@ -138,7 +138,7 @@
       "id": "food-3",
       "type": "bush",
       "resource": "food",
-      "stock": 10.2,
+      "stock": 10.6,
       "pos": [
         13,
         12
@@ -221,8 +221,8 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 40,
-        "energy": 40,
+        "hunger": 45,
+        "energy": 36,
         "company": 100
       },
       "task": "fire",
@@ -311,8 +311,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        -0.64,
-        0.24
+        -1.5,
+        -0.5
       ],
       "talent": "food",
       "likes": "food",
@@ -320,9 +320,9 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 55,
-        "energy": 25,
-        "company": 55.0
+        "hunger": 60,
+        "energy": 21,
+        "company": 88.0
       },
       "task": "fire",
       "carry": {
@@ -418,9 +418,9 @@
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 60,
-        "energy": 67.0,
-        "company": 14.5
+        "hunger": 65,
+        "energy": 79.0,
+        "company": 23.5
       },
       "task": "sleep",
       "carry": {},
@@ -500,26 +500,27 @@
       "tired_day": 13
     }
   ],
-  "pot": 7,
+  "pot": 6,
   "today": {
     "delivered": 9,
     "at_fire": [
       "npc-1",
-      "npc-3"
+      "npc-3",
+      "npc-2"
     ],
     "ledger": {
       "stores_in": {
         "food": 9
       },
       "stores_out": {
-        "food": 3.3
+        "food": 9.3
       },
       "project": {},
       "pot_in": 0,
-      "pot_out": 0
+      "pot_out": 1
     }
   },
-  "fires": 30,
+  "fires": 31,
   "ledgers": [
     {
       "stores_in": {
