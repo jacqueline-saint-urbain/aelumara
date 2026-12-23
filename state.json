@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 743,
-  "day": 31,
-  "time": "2026-11-25T15:00:00Z",
+  "tick": 744,
+  "day": 32,
+  "time": "2026-11-25T16:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 19.7
+    "food": 22.73
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 5.6,
+      "stock": 4.0,
       "pos": [
         4,
         11
@@ -128,7 +128,7 @@
       "id": "food-2",
       "type": "bush",
       "resource": "food",
-      "stock": 10.8,
+      "stock": 11.2,
       "pos": [
         -8,
         9
@@ -214,30 +214,28 @@
       "color": "#ef6f6c",
       "home": "hut-1",
       "pos": [
-        5.65,
-        5.23
+        6,
+        4
       ],
       "talent": "wood",
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 15,
-        "energy": 61,
-        "company": 86
+        "hunger": 20,
+        "energy": 57,
+        "company": 85.5
       },
       "task": "deliver",
-      "carry": {
-        "food": 2
-      },
+      "carry": {},
       "say": "A meal from the stores.",
-      "delivered": 111,
+      "delivered": 113,
       "shells": 10,
       "temperament": 0.643,
-      "disposition": 0.6816,
+      "disposition": 0.6835,
       "disposition_week": 0.6805,
       "admires": "npc-2",
       "choices": {
-        "group": 1,
+        "group": 0,
         "self": 0
       },
       "fire_day": 31,
@@ -245,10 +243,6 @@
       "fire_hour": 19,
       "acts": [
         [
-          0,
-          1
-        ],
-        [
           1,
           0
         ],
@@ -299,6 +293,10 @@
         [
           0,
           1
+        ],
+        [
+          1,
+          0
         ]
       ],
       "portion_day": 4
@@ -310,8 +308,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        2.24,
-        1.56
+        6,
+        4
       ],
       "talent": "food",
       "likes": "food",
@@ -319,24 +317,22 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 10,
-        "energy": 61,
-        "company": 60.0
+        "hunger": 15,
+        "energy": 57,
+        "company": 58.0
       },
-      "task": "eat",
-      "carry": {
-        "food": 3
-      },
+      "task": "deliver",
+      "carry": {},
       "say": "A meal from the stores.",
-      "delivered": 105,
+      "delivered": 108,
       "shells": 2,
       "stone_day": 31,
       "temperament": 0.722,
-      "disposition": 0.7084,
+      "disposition": 0.7059,
       "disposition_week": 0.7131,
       "admires": "npc-3",
       "choices": {
-        "group": 1,
+        "group": 0,
         "self": 0
       },
       "fire_day": 31,
@@ -348,10 +344,6 @@
           0
         ],
         [
-          1,
-          0
-        ],
-        [
           0,
           1
         ],
@@ -382,6 +374,10 @@
         [
           0,
           1
+        ],
+        [
+          1,
+          0
         ],
         [
           1,
@@ -408,25 +404,27 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        6,
-        4
+        4,
+        11
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 25,
-        "energy": 64.0,
-        "company": 9.5
+        "hunger": 30,
+        "energy": 58.0,
+        "company": 9.0
       },
-      "task": "deliver",
-      "carry": {},
+      "task": "gather_food",
+      "carry": {
+        "food": 2
+      },
       "say": "Berries for everyone.",
       "delivered": 175,
       "shells": 14,
       "temperament": 0.503,
-      "disposition": 0.5692,
+      "disposition": 0.5718,
       "disposition_week": 0.5656,
       "admires": "npc-1",
       "choices": {
@@ -439,10 +437,6 @@
       "acts": [
         [
           0,
-          0
-        ],
-        [
-          0,
           1
         ],
         [
@@ -491,6 +485,10 @@
         ],
         [
           1,
+          0
+        ],
+        [
+          0,
           0
         ]
       ],
@@ -500,44 +498,22 @@
   ],
   "pot": 7,
   "today": {
-    "delivered": 12,
-    "at_fire": [
-      "npc-1",
-      "npc-3",
-      "npc-2"
-    ],
+    "delivered": 5,
+    "at_fire": [],
     "ledger": {
       "stores_in": {
-        "food": 12
+        "food": 5
       },
       "stores_out": {
-        "food": 15.3
+        "food": 1.97
       },
       "project": {},
-      "pot_in": 1,
-      "pot_out": 1
+      "pot_in": 0,
+      "pot_out": 0
     }
   },
   "fires": 31,
   "ledgers": [
-    {
-      "stores_in": {
-        "food": 16
-      },
-      "stores_out": {
-        "food": 12.2
-      },
-      "project": {},
-      "pot_in": 1,
-      "pot_out": 0,
-      "day": 17,
-      "pot": 1,
-      "shells": {
-        "Bram": 10,
-        "Sélie": 2,
-        "Nilo": 14
-      }
-    },
     {
       "stores_in": {
         "food": 16
@@ -765,6 +741,24 @@
       "pot_in": 1,
       "pot_out": 1,
       "day": 30,
+      "pot": 7,
+      "shells": {
+        "Bram": 10,
+        "Sélie": 2,
+        "Nilo": 14
+      }
+    },
+    {
+      "stores_in": {
+        "food": 12
+      },
+      "stores_out": {
+        "food": 15.3
+      },
+      "project": {},
+      "pot_in": 1,
+      "pot_out": 1,
+      "day": 31,
       "pot": 7,
       "shells": {
         "Bram": 10,
