@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 742,
+  "tick": 743,
   "day": 31,
-  "time": "2026-11-25T14:00:00Z",
+  "time": "2026-11-25T15:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 18.7
+    "food": 19.7
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 5.2,
+      "stock": 5.6,
       "pos": [
         4,
         11
@@ -128,7 +128,7 @@
       "id": "food-2",
       "type": "bush",
       "resource": "food",
-      "stock": 10.4,
+      "stock": 10.8,
       "pos": [
         -8,
         9
@@ -214,18 +214,18 @@
       "color": "#ef6f6c",
       "home": "hut-1",
       "pos": [
-        4,
-        11
+        5.65,
+        5.23
       ],
       "talent": "wood",
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 10,
-        "energy": 65,
-        "company": 87
+        "hunger": 15,
+        "energy": 61,
+        "company": 86
       },
-      "task": "eat",
+      "task": "deliver",
       "carry": {
         "food": 2
       },
@@ -319,11 +319,11 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 55,
-        "energy": 65,
-        "company": 62.0
+        "hunger": 10,
+        "energy": 61,
+        "company": 60.0
       },
-      "task": "deliver",
+      "task": "eat",
       "carry": {
         "food": 3
       },
@@ -408,24 +408,22 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        0.48,
-        5.97
+        6,
+        4
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 20,
-        "energy": 70.0,
-        "company": 10.5
+        "hunger": 25,
+        "energy": 64.0,
+        "company": 9.5
       },
       "task": "deliver",
-      "carry": {
-        "food": 2
-      },
+      "carry": {},
       "say": "Berries for everyone.",
-      "delivered": 173,
+      "delivered": 175,
       "shells": 14,
       "temperament": 0.503,
       "disposition": 0.5692,
@@ -502,7 +500,7 @@
   ],
   "pot": 7,
   "today": {
-    "delivered": 10,
+    "delivered": 12,
     "at_fire": [
       "npc-1",
       "npc-3",
@@ -510,10 +508,10 @@
     ],
     "ledger": {
       "stores_in": {
-        "food": 10
+        "food": 12
       },
       "stores_out": {
-        "food": 14.3
+        "food": 15.3
       },
       "project": {},
       "pot_in": 1,
