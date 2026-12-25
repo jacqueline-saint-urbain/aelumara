@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 750,
+  "tick": 751,
   "day": 32,
-  "time": "2026-11-25T22:00:00Z",
+  "time": "2026-11-25T23:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 2.4,
+      "stock": 2.8,
       "pos": [
         4,
         11
@@ -138,7 +138,7 @@
       "id": "food-3",
       "type": "bush",
       "resource": "food",
-      "stock": 11.2,
+      "stock": 11.6,
       "pos": [
         13,
         12
@@ -214,16 +214,16 @@
       "color": "#ef6f6c",
       "home": "hut-1",
       "pos": [
-        1.38,
-        4.56
+        -1.5,
+        -0.5
       ],
       "talent": "wood",
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 50,
-        "energy": 33,
-        "company": 82.5
+        "hunger": 55,
+        "energy": 29,
+        "company": 100
       },
       "task": "fire",
       "carry": {},
@@ -235,10 +235,10 @@
       "disposition_week": 0.6805,
       "admires": "npc-2",
       "choices": {
-        "group": 0,
+        "group": 1,
         "self": 0
       },
-      "fire_day": 31,
+      "fire_day": 32,
       "fire_choice": true,
       "fire_hour": 19,
       "acts": [
@@ -299,7 +299,8 @@
           0
         ]
       ],
-      "portion_day": 4
+      "portion_day": 4,
+      "short_night": true
     },
     {
       "id": "npc-2",
@@ -308,8 +309,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        1.38,
-        4.56
+        -1.5,
+        -0.5
       ],
       "talent": "food",
       "likes": "food",
@@ -317,9 +318,9 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 45,
-        "energy": 33,
-        "company": 52.0
+        "hunger": 50,
+        "energy": 29,
+        "company": 75.0
       },
       "task": "fire",
       "carry": {},
@@ -333,10 +334,10 @@
       "admires": "npc-3",
       "choices": {
         "group": 0,
-        "self": 0
+        "self": 1
       },
-      "fire_day": 31,
-      "fire_choice": true,
+      "fire_day": 32,
+      "fire_choice": false,
       "fire_hour": 19,
       "acts": [
         [
@@ -404,19 +405,19 @@
       "color": "#80ed99",
       "home": "fire",
       "pos": [
-        6,
-        4
+        -1.5,
+        -0.5
       ],
       "speed_bonus": 3,
       "rest_rate": 1.5,
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 10,
-        "energy": 22.0,
-        "company": 3.5
+        "hunger": 15,
+        "energy": 16.0,
+        "company": 27.5
       },
-      "task": "eat",
+      "task": "fire",
       "carry": {},
       "say": "A meal from the stores.",
       "delivered": 179,
@@ -427,10 +428,10 @@
       "admires": "npc-1",
       "choices": {
         "group": 0,
-        "self": 0
+        "self": 1
       },
-      "fire_day": 30,
-      "fire_choice": true,
+      "fire_day": 32,
+      "fire_choice": false,
       "fire_hour": 19,
       "acts": [
         [
@@ -497,7 +498,11 @@
   "pot": 7,
   "today": {
     "delivered": 13,
-    "at_fire": [],
+    "at_fire": [
+      "npc-1",
+      "npc-2",
+      "npc-3"
+    ],
     "ledger": {
       "stores_in": {
         "food": 13
