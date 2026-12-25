@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 752,
+  "tick": 753,
   "day": 32,
-  "time": "2026-11-26T00:00:00Z",
+  "time": "2026-11-26T01:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -34,7 +34,7 @@
   "stores": {
     "wood": 0,
     "fiber": 0,
-    "food": 29.0
+    "food": 23.0
   },
   "nodes": [
     {
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 3.2,
+      "stock": 3.6,
       "pos": [
         4,
         11
@@ -221,8 +221,8 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 60,
-        "energy": 25,
+        "hunger": 65,
+        "energy": 21,
         "company": 100
       },
       "task": "fire",
@@ -309,8 +309,8 @@
       "color": "#56cfe1",
       "home": "hut-2",
       "pos": [
-        -1.5,
-        -0.5
+        4.31,
+        1.01
       ],
       "talent": "food",
       "likes": "food",
@@ -318,11 +318,11 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 55,
+        "hunger": 60,
         "energy": 25,
-        "company": 73.0
+        "company": 71.0
       },
-      "task": "sleep",
+      "task": "go_home",
       "carry": {},
       "say": "Good night, all. I need my bed.",
       "delivered": 110,
@@ -413,9 +413,9 @@
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 20,
-        "energy": 28.0,
-        "company": 26.5
+        "hunger": 25,
+        "energy": 40.0,
+        "company": 35.5
       },
       "task": "sleep",
       "carry": {},
@@ -495,7 +495,7 @@
       "tired_day": 13
     }
   ],
-  "pot": 7,
+  "pot": 6,
   "today": {
     "delivered": 13,
     "at_fire": [
@@ -507,17 +507,17 @@
         "food": 13
       },
       "stores_out": {
-        "food": 3.7
+        "food": 9.7
       },
       "project": {},
       "pot_in": 0,
-      "pot_out": 0
+      "pot_out": 1
     },
     "left_fire": [
       "npc-2"
     ]
   },
-  "fires": 31,
+  "fires": 32,
   "ledgers": [
     {
       "stores_in": {
