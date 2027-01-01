@@ -1,9 +1,9 @@
 {
   "v": 2,
   "seed": 2026,
-  "tick": 780,
+  "tick": 781,
   "day": 33,
-  "time": "2026-11-27T04:00:00Z",
+  "time": "2026-11-27T05:00:00Z",
   "flags": {
     "raft_ready": true,
     "shelter_ready": true
@@ -118,7 +118,7 @@
       "id": "food-1",
       "type": "bush",
       "resource": "food",
-      "stock": 2.4,
+      "stock": 2.8,
       "pos": [
         4,
         11
@@ -221,9 +221,9 @@
       "likes": "wood",
       "line": "You don't talk about a raft. You build it.",
       "needs": {
-        "hunger": 40,
-        "energy": 61,
-        "company": 75.5
+        "hunger": 45,
+        "energy": 73,
+        "company": 74.5
       },
       "task": "sleep",
       "carry": {
@@ -319,9 +319,9 @@
       "company_rate": 2,
       "line": "The tide always brings something back. You have to be there when it goes out.",
       "needs": {
-        "hunger": 75,
-        "energy": 48,
-        "company": 80.0
+        "hunger": 80,
+        "energy": 60,
+        "company": 78.0
       },
       "task": "sleep",
       "carry": {
@@ -417,9 +417,9 @@
       "likes": "fiber",
       "line": "What's that, over there?",
       "needs": {
-        "hunger": 60,
-        "energy": 76.0,
-        "company": 21.0
+        "hunger": 65,
+        "energy": 85,
+        "company": 20.0
       },
       "task": "sleep",
       "carry": {
